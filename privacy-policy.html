@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gizlilik Politikası — FortLock / Privacy Policy — FortLock</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --border: #e2e8f0;
+      --accent: #059669;
+      --accent-soft: #ecfdf5;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0f172a;
+        --surface: #1e293b;
+        --text: #f1f5f9;
+        --muted: #94a3b8;
+        --border: #334155;
+        --accent: #34d399;
+        --accent-soft: #064e3b;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    .wrap {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 32px 20px 64px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 28px 24px;
+    }
+    .topbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-bottom: 18px;
+    }
+    .badge {
+      display: inline-block;
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-weight: 700;
+      font-size: 12px;
+      padding: 4px 10px;
+      border-radius: 999px;
+      letter-spacing: 0.02em;
+    }
+    .lang-switch {
+      display: inline-flex;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      overflow: hidden;
+    }
+    .lang-switch button {
+      border: 0;
+      background: transparent;
+      color: var(--muted);
+      padding: 6px 14px;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .lang-switch button.active {
+      background: var(--accent);
+      color: #ffffff;
+    }
+    h1 { font-size: 26px; margin: 0 0 8px; line-height: 1.25; }
+    h2 { font-size: 18px; margin: 26px 0 8px; }
+    p, li { color: var(--text); }
+    .meta {
+      color: var(--muted);
+      font-size: 14px;
+      margin: 0 0 20px;
+      padding-bottom: 16px;
+      border-bottom: 1px solid var(--border);
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 12px 0 18px;
+      font-size: 14px;
+    }
+    th, td {
+      text-align: left;
+      padding: 10px 12px;
+      border: 1px solid var(--border);
+      vertical-align: top;
+    }
+    th { background: var(--bg); }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.9em;
+      background: var(--bg);
+      padding: 1px 5px;
+      border-radius: 5px;
+    }
+    [data-lang].hidden { display: none; }
+    footer {
+      margin-top: 24px;
+      text-align: center;
+      font-size: 13px;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <article class="card">
+      <div class="topbar">
+        <span class="badge">100% OFFLINE · ZERO DATA COLLECTION</span>
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button id="btn-tr" class="active" type="button" onclick="setLang('tr')">Türkçe</button>
+          <button id="btn-en" type="button" onclick="setLang('en')">English</button>
+        </div>
+      </div>
+
+      <section data-lang="tr">
+        <h1>Gizlilik Politikası — FortLock</h1>
+        <p class="meta">
+          <strong>Son Güncelleme:</strong> 28 Aralık 2026 &nbsp;·&nbsp;
+          <strong>Paket:</strong> <code>com.fortlock.vault</code> &nbsp;·&nbsp;
+          <strong>Geliştirici:</strong> SealTech Studio &nbsp;·&nbsp;
+          <strong>İletişim:</strong> sealtechstudio@gmail.com
+        </p>
+
+        <h2>1. Özet</h2>
+        <p><strong>FortLock</strong>, tamamen çevrim dışı çalışan şifreli bir kişisel belge ve medya arşividir.</p>
+        <ul>
+          <li>Hiçbir kişisel veriyi toplamaz, saklamaz, satmaz veya üçüncü taraflarla paylaşmaz.</li>
+          <li>Uygulamanın internet izni (<code>INTERNET</code>) yoktur; hiçbir veri cihaz dışına gönderilmez.</li>
+          <li>Hesap oluşturma, bulut eşitleme, reklam, analitik veya izleme SDK'sı bulunmaz.</li>
+        </ul>
+
+        <h2>2. Cihazınızda İşlenen Veriler</h2>
+        <p>Eklediğiniz tüm belgeler, fotoğraflar, videolar, etiketler, hatırlatıcılar ve güvenlik geçmişi kayıtları yalnızca kendi cihazınızda şifreli olarak saklanır:</p>
+        <ul>
+          <li><strong>Veritabanı:</strong> SQLite3MultipleCiphers (<code>ChaCha20-Poly1305</code>) ile şifrelenir.</li>
+          <li><strong>Dosyalar ve Küçük Resimler:</strong> Parçalı <code>AES-256-GCM</code> ile şifrelenir.</li>
+          <li><strong>Anahtarlar:</strong> Cihazda üretilir; kasa PIN'i / kurtarma parolası (<code>PBKDF2-HMAC-SHA256</code>) ve biyometri açıldığında Android Keystore ile korunur.</li>
+          <li><strong>Cihaz İçi Tarama ve OCR:</strong> Belge kenarı tespiti (TFLite) ve metin tanıma (PaddleOCR ONNX) %100 cihaz içinde çevrim dışı çalışır.</li>
+          <li><strong>Android Bulut Yedekleme:</strong> Kapalıdır (<code>allowBackup="false"</code>).</li>
+        </ul>
+
+        <h2>3. Kullanılan İzinler</h2>
+        <table>
+          <thead>
+            <tr><th>İzin</th><th>Kullanım Amacı</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><code>USE_BIOMETRIC</code></td>
+              <td>Kasa kilidini Android'in sistem biyometri doğrulamasıyla açmak için kullanılır. Biyometrik veriler uygulama tarafından okunmaz veya saklanmaz.</td>
+            </tr>
+            <tr>
+              <td><code>CAMERA</code></td>
+              <td>Yalnızca kullanıcı isteğiyle belge tarama/kamera çekimi ve kullanıcının ön bilgilendirmeyle açıkça etkinleştirdiği "İzinsiz Giriş Fotoğrafı" özelliği için kullanılır. Görüntüler yalnızca cihazda şifreli saklanır.</td>
+            </tr>
+            <tr>
+              <td><code>POST_NOTIFICATIONS</code></td>
+              <td>Yalnızca cihaz içi yerel belge hatırlatıcı bildirimleri (<code>AlarmManager</code>) için kullanılır. Kilit ekranında belge adları gizlenir.</td>
+            </tr>
+          </tbody>
+        </table>
+        <p>Uygulama <code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>, <code>READ_MEDIA_*</code> ve genel depolama izinlerini kullanmaz; dosya içe aktarma Android'in Storage Access Framework (SAF) sistemiyle yalnızca seçtiğiniz dosyalara sınırlıdır.</p>
+
+        <h2>4. Kullanıcı Kontrolü ve Veri Silme</h2>
+        <ul>
+          <li><strong>İzinsiz Giriş Fotoğrafı:</strong> Varsayılan olarak kapalıdır; etkinleştirilirse fotoğraflar yalnızca cihazda şifreli tutulur ve tek dokunuşla silinebilir.</li>
+          <li><strong>Şifreli Yedek (<code>.gkb</code>) ve Paylaşım:</strong> İsteğe bağlı olarak ayrı parolayla şifrelenmiş yedek <code>Download</code> klasörüne kaydedilebilir veya bir dosya başka bir uygulamayla paylaşılabilir. Paylaşım sonrası hedef uygulamanın gizlilik politikası geçerlidir.</li>
+          <li><strong>Veri Silme:</strong> Çöp Kutusu'ndan kalıcı silme yaparak veya uygulamayı kaldırarak tüm verileri tamamen silebilirsiniz.</li>
+        </ul>
+
+        <h2>5. Çocukların Gizliliği</h2>
+        <p>Uygulama 13 yaş altındaki çocuklara yönelik değildir ve hiçbir kullanıcıdan kişisel veri toplamaz.</p>
+
+        <h2>6. İletişim</h2>
+        <p>Sorularınız için: <strong><a href="mailto:sealtechstudio@gmail.com" style="color: inherit;">sealtechstudio@gmail.com</a></strong></p>
+      </section>
+
+      <section data-lang="en" class="hidden">
+        <h1>Privacy Policy — FortLock</h1>
+        <p class="meta">
+          <strong>Last Updated:</strong> December 28, 2026 &nbsp;·&nbsp;
+          <strong>Package:</strong> <code>com.fortlock.vault</code> &nbsp;·&nbsp;
+          <strong>Developer:</strong> SealTech Studio &nbsp;·&nbsp;
+          <strong>Contact:</strong> sealtechstudio@gmail.com
+        </p>
+
+        <h2>1. Summary</h2>
+        <p><strong>FortLock</strong> is a fully offline encrypted personal document and media archive.</p>
+        <ul>
+          <li>We do not collect, store, sell, or share any personal data with anyone.</li>
+          <li>The app declares no <code>INTERNET</code> permission; no data ever leaves your device over a network.</li>
+          <li>No user accounts, cloud sync, ads, analytics, or third-party tracking SDKs.</li>
+        </ul>
+
+        <h2>2. Data Processed Locally on Your Device</h2>
+        <p>All documents, photos, videos, tags, reminders, and security logs remain exclusively on your device in encrypted storage:</p>
+        <ul>
+          <li><strong>Database:</strong> Encrypted using SQLite3MultipleCiphers (<code>ChaCha20-Poly1305</code>).</li>
+          <li><strong>Files &amp; Thumbnails:</strong> Encrypted using chunked streaming <code>AES-256-GCM</code>.</li>
+          <li><strong>Keys:</strong> Generated on-device and wrapped with your vault PIN / recovery password (<code>PBKDF2-HMAC-SHA256</code>) and, if enabled, Android Keystore for biometric unlock.</li>
+          <li><strong>On-Device Scanning &amp; OCR:</strong> Document edge detection (TFLite) and text recognition (PaddleOCR ONNX) run 100% locally offline.</li>
+          <li><strong>Android Cloud Backup:</strong> Explicitly disabled (<code>allowBackup="false"</code>).</li>
+        </ul>
+
+        <h2>3. Permissions Used</h2>
+        <table>
+          <thead>
+            <tr><th>Permission</th><th>Purpose</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><code>USE_BIOMETRIC</code></td>
+              <td>Unlocks the vault via Android's system biometric prompt. Biometric data is never accessed or stored by the app.</td>
+            </tr>
+            <tr>
+              <td><code>CAMERA</code></td>
+              <td>Used only for user-initiated document scanning/capture and the opt-in "Intruder Capture" feature (enabled only after explicit disclosure). Images stay encrypted locally.</td>
+            </tr>
+            <tr>
+              <td><code>POST_NOTIFICATIONS</code></td>
+              <td>Used solely for local on-device reminder notifications (<code>AlarmManager</code>). Document titles are hidden on the lock screen.</td>
+            </tr>
+          </tbody>
+        </table>
+        <p>The app does not use <code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>, <code>READ_MEDIA_*</code>, or broad storage permissions. File import uses Android's Storage Access Framework (SAF), limited to files you explicitly select.</p>
+
+        <h2>4. User Control &amp; Data Deletion</h2>
+        <ul>
+          <li><strong>Intruder Capture:</strong> Off by default; if enabled, photos are encrypted on-device and can be deleted anytime.</li>
+          <li><strong>Encrypted Backups (<code>.gkb</code>) &amp; Sharing:</strong> Users can export a separately password-protected <code>.gkb</code> archive to <code>Downloads</code> or share files to another app. Once shared, the receiving app's policy applies.</li>
+          <li><strong>Deleting Data:</strong> Permanently delete files from Trash or uninstall the app to remove all local data.</li>
+        </ul>
+
+        <h2>5. Children's Privacy</h2>
+        <p>The app is not directed to children under 13 and does not collect personal data from any user.</p>
+
+        <h2>6. Contact</h2>
+        <p>For privacy inquiries: <strong><a href="mailto:sealtechstudio@gmail.com" style="color: inherit;">sealtechstudio@gmail.com</a></strong></p>
+      </section>
+    </article>
+    <footer>FortLock — Offline Encrypted Docs &amp; Media Vault</footer>
+  </main>
+  <script>
+    function setLang(lang) {
+      document.documentElement.lang = lang;
+      document.querySelectorAll('[data-lang]').forEach(function (el) {
+        el.classList.toggle('hidden', el.getAttribute('data-lang') !== lang);
+      });
+      document.getElementById('btn-tr').classList.toggle('active', lang === 'tr');
+      document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+    }
+  </script>
+</body>
+</html>
